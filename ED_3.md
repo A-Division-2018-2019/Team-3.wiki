@@ -9,8 +9,8 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Word.Document>
 <meta name=Generator content="Microsoft Word 12">
 <meta name=Originator content="Microsoft Word 12">
-<link rel=File-List href="Task%202_files/filelist.xml">
-<link rel=Edit-Time-Data href="Task%202_files/editdata.mso">
+<link rel=File-List href="ed_3_files/filelist.xml">
+<link rel=Edit-Time-Data href="ed_3_files/editdata.mso">
 <!--[if !mso]>
 <style>
 v\:* {behavior:url(#default#VML);}
@@ -20,24 +20,28 @@ w\:* {behavior:url(#default#VML);}
 </style>
 <![endif]--><!--[if gte mso 9]><xml>
  <o:DocumentProperties>
-  <o:Author>admin</o:Author>
+  <o:Author>Pramod Kurade</o:Author>
   <o:Template>Normal</o:Template>
   <o:LastAuthor>admin</o:LastAuthor>
-  <o:Revision>1</o:Revision>
-  <o:TotalTime>1</o:TotalTime>
-  <o:Created>2018-09-21T18:34:00Z</o:Created>
-  <o:LastSaved>2018-09-21T18:35:00Z</o:LastSaved>
-  <o:Pages>6</o:Pages>
-  <o:Words>120</o:Words>
-  <o:Characters>689</o:Characters>
-  <o:Lines>5</o:Lines>
-  <o:Paragraphs>1</o:Paragraphs>
-  <o:CharactersWithSpaces>808</o:CharactersWithSpaces>
+  <o:Revision>2</o:Revision>
+  <o:TotalTime>601</o:TotalTime>
+  <o:Created>2018-09-24T03:09:00Z</o:Created>
+  <o:LastSaved>2018-09-24T03:09:00Z</o:LastSaved>
+  <o:Pages>7</o:Pages>
+  <o:Words>251</o:Words>
+  <o:Characters>1431</o:Characters>
+  <o:Lines>11</o:Lines>
+  <o:Paragraphs>3</o:Paragraphs>
+  <o:CharactersWithSpaces>1679</o:CharactersWithSpaces>
   <o:Version>12.00</o:Version>
  </o:DocumentProperties>
+ <o:OfficeDocumentSettings>
+  <o:RelyOnVML/>
+  <o:AllowPNG/>
+ </o:OfficeDocumentSettings>
 </xml><![endif]-->
-<link rel=themeData href="Task%202_files/themedata.thmx">
-<link rel=colorSchemeMapping href="Task%202_files/colorschememapping.xml">
+<link rel=themeData href="ed_3_files/themedata.thmx">
+<link rel=colorSchemeMapping href="ed_3_files/colorschememapping.xml">
 <!--[if gte mso 9]><xml>
  <w:WordDocument>
   <w:TrackMoves>false</w:TrackMoves>
@@ -64,12 +68,11 @@ w\:* {behavior:url(#default#VML);}
    <w:Word11KerningPairs/>
    <w:CachedColBalance/>
   </w:Compatibility>
-  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
   <m:mathPr>
    <m:mathFont m:val="Cambria Math"/>
    <m:brkBin m:val="before"/>
    <m:brkBinSub m:val="--"/>
-   <m:smallFrac m:val="off"/>
+   <m:smallFrac/>
    <m:dispDef/>
    <m:lMargin m:val="0"/>
    <m:rMargin m:val="0"/>
@@ -339,6 +342,13 @@ w\:* {behavior:url(#default#VML);}
 <!--
  /* Font Definitions */
  @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;
+	mso-font-charset:2;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:0 268435456 0 0 -2147483648 0;}
+@font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;
 	mso-font-charset:0;
@@ -393,6 +403,99 @@ p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
 	mso-fareast-font-family:Calibri;
 	mso-fareast-theme-font:minor-latin;
 	mso-fareast-language:EN-US;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	line-height:107%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	mso-add-space:auto;
+	line-height:107%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	mso-add-space:auto;
+	line-height:107%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{mso-style-priority:34;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-type:export-only;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	mso-add-space:auto;
+	line-height:107%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
 span.BalloonTextChar
 	{mso-style-name:"Balloon Text Char";
 	mso-style-noshow:yes;
@@ -420,8 +523,8 @@ span.BalloonTextChar
 	mso-fareast-language:EN-US;}
 .MsoPapDefault
 	{mso-style-type:export-only;
-	margin-bottom:10.0pt;
-	line-height:115%;}
+	margin-bottom:8.0pt;
+	line-height:107%;}
 @page Section1
 	{size:595.3pt 841.9pt;
 	margin:72.0pt 72.0pt 72.0pt 72.0pt;
@@ -430,6 +533,53 @@ span.BalloonTextChar
 	mso-paper-source:0;}
 div.Section1
 	{page:Section1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:46145433;
+	mso-list-type:hybrid;
+	mso-list-template-ids:284720586 -1160070030 1074331651 1074331653 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653;}
+@list l0:level1
+	{mso-level-start-at:0;
+	mso-level-number-format:bullet;
+	mso-level-text:-;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Times New Roman","serif";
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;}
+@list l1
+	{mso-list-id:229467359;
+	mso-list-type:hybrid;
+	mso-list-template-ids:842585288 -1094529872 1074331651 1074331653 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653;}
+@list l1:level1
+	{mso-level-start-at:0;
+	mso-level-number-format:bullet;
+	mso-level-text:-;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Times New Roman","serif";
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;}
+@list l2
+	{mso-list-id:1399128575;
+	mso-list-type:hybrid;
+	mso-list-template-ids:1211301640 258116934 1074331651 1074331653 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653;}
+@list l2:level1
+	{mso-level-start-at:0;
+	mso-level-number-format:bullet;
+	mso-level-text:-;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Times New Roman","serif";
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;}
+ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
 -->
 </style>
 <!--[if gte mso 10]>
@@ -446,9 +596,9 @@ div.Section1
 	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
 	mso-para-margin-top:0cm;
 	mso-para-margin-right:0cm;
-	mso-para-margin-bottom:10.0pt;
+	mso-para-margin-bottom:8.0pt;
 	mso-para-margin-left:0cm;
-	line-height:115%;
+	line-height:107%;
 	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Calibri","sans-serif";
@@ -484,7 +634,7 @@ table.MsoTableGrid
 	mso-fareast-language:EN-US;}
 </style>
 <![endif]--><!--[if gte mso 9]><xml>
- <o:shapedefaults v:ext="edit" spidmax="2050"/>
+ <o:shapedefaults v:ext="edit" spidmax="5122"/>
 </xml><![endif]--><!--[if gte mso 9]><xml>
  <o:shapelayout v:ext="edit">
   <o:idmap v:ext="edit" data="1"/>
@@ -502,12 +652,11 @@ mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi'>Task
 conceptual models below.<o:p></o:p></span></b></p>
 
 <p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
-style='font-size:12.0pt;line-height:107%;font-family:"Times New Roman","serif"'>Design
-idea :-1<o:p></o:p></span></b></p>
+style='font-size:12.0pt;line-height:107%;font-family:"Times New Roman","serif"'>Concept
+<span style='mso-spacerun:yes'> </span>:-1<o:p></o:p></span></b></p>
 
-<p class=MsoNormal><!--[if gte vml 1]><v:shapetype id="_x0000_t75" coordsize="21600,21600"
- o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe" filled="f"
- stroked="f">
+<p class=MsoNormal><v:shapetype id="_x0000_t75" coordsize="21600,21600" o:spt="75"
+ o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
  <v:stroke joinstyle="miter"/>
  <v:formulas>
   <v:f eqn="if lineDrawn pixelLineWidth 0"/>
@@ -532,9 +681,8 @@ idea :-1<o:p></o:p></span></b></p>
  mso-wrap-distance-bottom:0;mso-position-horizontal:absolute;
  mso-position-horizontal-relative:text;mso-position-vertical:absolute;
  mso-position-vertical-relative:text'>
- <v:imagedata src="Task%202_files/image001.jpg" o:title=""/>
-</v:shape><![endif]--><![if !vml]><img width=563 height=532
-src="Task%202_files/image002.jpg" v:shapes="Picture_x0020_2"><![endif]><o:p>&nbsp;</o:p></p>
+ <v:imagedata src="ed_3_files/image001.jpg" o:title=""/>
+</v:shape><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
@@ -556,8 +704,9 @@ style='mso-tab-count:11'>                           �
 style='mso-tab-count:11'>                                                                                                                                                                                                                                                </span><span
 style='mso-tab-count:11'>                                                                                                                                                                                                                                                </span><span
 style='mso-tab-count:11'>                                                                                                                                                                                                                                                </span><span
-style='mso-tab-count:10'>                                                                                                                                                                                                                                </span><span
-style='mso-tab-count:1'>                </span><span style='mso-tab-count:11'>                                                                                                                                                                                                                                                </span><span
+style='mso-tab-count:11'>                                                                                                                                                                                                                                                </span><span
+style='mso-tab-count:2'>                                                                                                </span><span
+style='mso-tab-count:9'>                                                                                                                                                </span><span
 style='mso-tab-count:11'>                                                                                                                                                                                                                                                </span><span
 style='mso-tab-count:11'>                                                                                                                                                                                                                                                </span><span
 style='mso-tab-count:11'>                                                                                                                                                                                                                                                </span><span
@@ -584,12 +733,11 @@ normal'><span style='font-size:12.0pt;line-height:107%;font-family:"Times New Ro
 <p class=MsoNormal style='tab-stops:188.35pt'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal style='tab-stops:188.35pt'><span style='mso-fareast-language:
-EN-IN;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_3"
- o:spid="_x0000_i1027" type="#_x0000_t75" style='width:450.75pt;height:339pt;
- rotation:-90;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="Task%202_files/image003.jpg" o:title=""/>
-</v:shape><![endif]--><![if !vml]><img width=452 height=601
-src="Task%202_files/image004.jpg" v:shapes="Picture_x0020_3"><![endif]></span></p>
+EN-IN;mso-no-proof:yes'><v:shape id="Picture_x0020_3" o:spid="_x0000_i1027"
+ type="#_x0000_t75" style='width:450.75pt;height:339pt;rotation:-90;
+ visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="ed_3_files/image002.jpg" o:title=""/>
+</v:shape></span></p>
 
 <span style='font-size:11.0pt;line-height:107%;font-family:"Calibri","sans-serif";
 mso-ascii-theme-font:minor-latin;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
@@ -607,12 +755,11 @@ normal'><span style='font-size:14.0pt;line-height:107%;font-family:"Times New Ro
 <p class=MsoNormal style='tab-stops:188.35pt'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal style='tab-stops:188.35pt'><span style='mso-fareast-language:
-EN-IN;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_4"
- o:spid="_x0000_i1026" type="#_x0000_t75" style='width:392.25pt;height:522.75pt;
- visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="Task%202_files/image005.jpg" o:title=""/>
-</v:shape><![endif]--><![if !vml]><img width=523 height=697
-src="Task%202_files/image006.jpg" v:shapes="Picture_x0020_4"><![endif]></span></p>
+EN-IN;mso-no-proof:yes'><v:shape id="Picture_x0020_4" o:spid="_x0000_i1026"
+ type="#_x0000_t75" style='width:392.25pt;height:522.75pt;visibility:visible;
+ mso-wrap-style:square'>
+ <v:imagedata src="ed_3_files/image003.jpg" o:title=""/>
+</v:shape></span></p>
 
 <span style='font-size:11.0pt;line-height:107%;font-family:"Calibri","sans-serif";
 mso-ascii-theme-font:minor-latin;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
@@ -631,12 +778,11 @@ normal'><span style='font-size:14.0pt;line-height:107%;font-family:"Times New Ro
 <p class=MsoNormal style='tab-stops:188.35pt'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal style='tab-stops:188.35pt'><span style='mso-fareast-language:
-EN-IN;mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_5"
- o:spid="_x0000_i1025" type="#_x0000_t75" style='width:455.25pt;height:369pt;
- rotation:180;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="Task%202_files/image007.jpg" o:title=""/>
-</v:shape><![endif]--><![if !vml]><img width=607 height=492
-src="Task%202_files/image008.jpg" v:shapes="Picture_x0020_5"><![endif]></span></p>
+EN-IN;mso-no-proof:yes'><v:shape id="Picture_x0020_5" o:spid="_x0000_i1025"
+ type="#_x0000_t75" style='width:455.25pt;height:369pt;rotation:180;
+ visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="ed_3_files/image004.jpg" o:title=""/>
+</v:shape></span></p>
 
 <p class=MsoNormal style='tab-stops:188.35pt'><span style='mso-tab-count:2'>                                                                                                </span></p>
 
@@ -663,89 +809,98 @@ stated objective weightage for the product<o:p></o:p></span></b></p>
  <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;height:29.2pt'>
   <td width=298 valign=top style='width:223.7pt;border:solid windowtext 1.0pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:29.2pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><b style='mso-bidi-font-weight:
-  normal'><span style='font-size:10.0pt;line-height:107%;font-family:"Times New Roman","serif"'>Objectives<o:p></o:p></span></b></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><b style='mso-bidi-font-weight:normal'><span
+  style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Objectives<o:p></o:p></span></b></p>
   </td>
   <td width=298 valign=top style='width:223.7pt;border:solid windowtext 1.0pt;
   border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
   solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:29.2pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><b style='mso-bidi-font-weight:
-  normal'><span style='font-size:10.0pt;line-height:107%;font-family:"Times New Roman","serif"'>Weightage<o:p></o:p></span></b></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><b style='mso-bidi-font-weight:normal'><span
+  style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Weightage<o:p></o:p></span></b></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:1;height:27.35pt'>
   <td width=298 valign=top style='width:223.7pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:27.35pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>Quick responding<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Quick
+  responding<o:p></o:p></span></p>
   </td>
   <td width=298 valign=top style='width:223.7pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:27.35pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>9<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>9<o:p></o:p></span></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:2;height:29.2pt'>
   <td width=298 valign=top style='width:223.7pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:29.2pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>User friendly<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>User
+  friendly<o:p></o:p></span></p>
   </td>
   <td width=298 valign=top style='width:223.7pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:29.2pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>7<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>7<o:p></o:p></span></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:3;height:29.2pt'>
   <td width=298 valign=top style='width:223.7pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:29.2pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>Cost effectiveness<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Cost
+  effectiveness<o:p></o:p></span></p>
   </td>
   <td width=298 valign=top style='width:223.7pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:29.2pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>6<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>6<o:p></o:p></span></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:4;height:27.35pt'>
   <td width=298 valign=top style='width:223.7pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:27.35pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>Safety<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Safety<o:p></o:p></span></p>
   </td>
   <td width=298 valign=top style='width:223.7pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:27.35pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>5<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>5<o:p></o:p></span></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:27.35pt'>
   <td width=298 valign=top style='width:223.7pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:27.35pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>Less maintenance<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Less
+  maintenance<o:p></o:p></span></p>
   </td>
   <td width=298 valign=top style='width:223.7pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:27.35pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>4<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>4<o:p></o:p></span></p>
   </td>
  </tr>
 </table>
@@ -764,73 +919,81 @@ CHART<o:p></o:p></span></b></p>
  <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;height:26.8pt'>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><b style='mso-bidi-font-weight:
-  normal'><span style='font-size:10.0pt;line-height:107%;font-family:"Times New Roman","serif"'>Objectives<o:p></o:p></span></b></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><b style='mso-bidi-font-weight:normal'><span
+  style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Objectives<o:p></o:p></span></b></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
   solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><b style='mso-bidi-font-weight:
-  normal'><span style='font-size:10.0pt;mso-bidi-font-size:11.0pt;line-height:
-  107%;font-family:"Times New Roman","serif"'>Design idea 1<o:p></o:p></span></b></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><b style='mso-bidi-font-weight:normal'><span
+  style='font-size:10.0pt;mso-bidi-font-size:11.0pt;font-family:"Times New Roman","serif"'>Design
+  idea 1<o:p></o:p></span></b></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
   solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><b style='mso-bidi-font-weight:
-  normal'><span style='font-size:10.0pt;mso-bidi-font-size:11.0pt;line-height:
-  107%;font-family:"Times New Roman","serif"'>Design idea 2<o:p></o:p></span></b></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><b style='mso-bidi-font-weight:normal'><span
+  style='font-size:10.0pt;mso-bidi-font-size:11.0pt;font-family:"Times New Roman","serif"'>Design
+  idea 2<o:p></o:p></span></b></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
   solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><b style='mso-bidi-font-weight:
-  normal'><span style='font-size:10.0pt;mso-bidi-font-size:11.0pt;line-height:
-  107%;font-family:"Times New Roman","serif"'>Design idea 3<o:p></o:p></span></b></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><b style='mso-bidi-font-weight:normal'><span
+  style='font-size:10.0pt;mso-bidi-font-size:11.0pt;font-family:"Times New Roman","serif"'>Design
+  idea 3<o:p></o:p></span></b></p>
   </td>
   <td width=122 valign=top style='width:91.15pt;border:solid windowtext 1.0pt;
   border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
   solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><b style='mso-bidi-font-weight:
-  normal'><span style='font-size:10.0pt;mso-bidi-font-size:11.0pt;line-height:
-  107%;font-family:"Times New Roman","serif"'>Design idea 4<o:p></o:p></span></b></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><b style='mso-bidi-font-weight:normal'><span
+  style='font-size:10.0pt;mso-bidi-font-size:11.0pt;font-family:"Times New Roman","serif"'>Design
+  idea 4<o:p></o:p></span></b></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:1;height:25.1pt'>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>Quick responding<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Quick
+  responding<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>+<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>+<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>+<a
-  name="_GoBack"></a><o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>+<a name="_GoBack"></a><o:p></o:p></span></p>
   </td>
   <td width=122 valign=top style='width:91.15pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>Datum</span><span
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>Datum</span><span
   style='font-family:"Times New Roman","serif"'><o:p></o:p></span></p>
   </td>
  </tr>
@@ -838,36 +1001,41 @@ CHART<o:p></o:p></span></b></p>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>User friendly<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>User
+  friendly<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>+<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>+<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>+<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>+<o:p></o:p></span></p>
   </td>
   <td width=122 valign=top style='width:91.15pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>Datum</span><span
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>Datum</span><span
   style='font-family:"Times New Roman","serif"'><o:p></o:p></span></p>
   </td>
  </tr>
@@ -875,221 +1043,247 @@ CHART<o:p></o:p></span></b></p>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-family:"Times New Roman","serif"'>Cost
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-family:"Times New Roman","serif"'>Cost
   effectiveness<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>+<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>+<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
   </td>
   <td width=122 valign=top style='width:91.15pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>Datum<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Datum<o:p></o:p></span></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:4;height:25.1pt'>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>Safety<o:p></o:p></span></p>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>Safety<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><s><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></s></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><s><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></s></p>
   </td>
   <td width=122 valign=top style='width:91.15pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>Datum<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Datum<o:p></o:p></span></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:5;height:23.95pt'>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:23.95pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>Less
-  maintenance<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>Less maintenance<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:23.95pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>+<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>+<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:23.95pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:23.95pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
   </td>
   <td width=122 valign=top style='width:91.15pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:23.95pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  line-height:107%;font-family:"Times New Roman","serif"'>Datum<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;font-family:"Times New Roman","serif"'>Datum<o:p></o:p></span></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:6;height:25.1pt'>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>+
-  score<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>+ score<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>26</span><span
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>26</span><span
   style='font-family:"Times New Roman","serif"'><o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>16<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>16<o:p></o:p></span></p>
   </td>
   <td width=122 valign=top style='width:91.15pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:7;height:26.8pt'>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-score<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-score<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-24<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-24<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-6<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-6<o:p></o:p></span></p>
   </td>
   <td width=122 valign=top style='width:91.15pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:26.8pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-<o:p></o:p></span></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:8;mso-yfti-lastrow:yes;height:25.1pt'>
   <td width=121 valign=top style='width:91.1pt;border:solid windowtext 1.0pt;
   border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
   padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>Total<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>Total<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>26<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>26<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>-24<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>-24<o:p></o:p></span></p>
   </td>
   <td width=121 valign=top style='width:91.1pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>10<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>10<o:p></o:p></span></p>
   </td>
   <td width=122 valign=top style='width:91.15pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:25.1pt'>
-  <p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:10.0pt;
-  mso-bidi-font-size:11.0pt;line-height:107%;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:10.0pt;mso-bidi-font-size:
+  11.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
   </td>
  </tr>
 </table>
@@ -1107,7 +1301,721 @@ page-break-before:always'>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'>Justification:-<o:p></o:p></span></p>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0 width=603
+ style='width:452.4pt;border-collapse:collapse;border:none;mso-border-alt:solid windowtext .5pt;
+ mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Design
+  idea no<o:p></o:p></span></p>
+  </td>
+  <td width=151 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>objective<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border:solid windowtext 1.0pt;
+  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Score<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>given<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border:solid windowtext 1.0pt;
+  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Justification<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1;height:30.8pt'>
+  <td width=151 rowspan=5 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
+  padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
+  style='mso-spacerun:yes'>  </span>1<span style='mso-spacerun:yes'>  </span><o:p></o:p></span></p>
+  </td>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Quick
+  responding<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>9<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Circular
+  motion<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>User
+  friendly<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>7<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>It
+  is easily accessible<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Cost
+  effectiveness<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>6<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Less
+  mechanism is used<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4;height:30.8pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Safety<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Same
+  as datum<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:30.8pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Less
+  maintenance<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>4<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0 width=603
+ style='width:452.4pt;border-collapse:collapse;border:none;mso-border-alt:solid windowtext .5pt;
+ mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Design
+  idea no<o:p></o:p></span></p>
+  </td>
+  <td width=151 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>objective<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border:solid windowtext 1.0pt;
+  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Score<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>given<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border:solid windowtext 1.0pt;
+  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Justification<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1;height:30.8pt'>
+  <td width=151 rowspan=5 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
+  padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>2<o:p></o:p></span></p>
+  </td>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Quick
+  responding<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>-9<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Time
+  consuming<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>User
+  friendly<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Same
+  as datum<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Cost
+  effectiveness<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>-6<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Costlier<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4;height:30.8pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Safety<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>-5<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Not
+  designed properly<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes;height:30.8pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Less
+  maintenance<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>-4<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>It
+  is required<o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0 width=603
+ style='width:452.4pt;border-collapse:collapse;border:none;mso-border-alt:solid windowtext .5pt;
+ mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Design
+  idea no<o:p></o:p></span></p>
+  </td>
+  <td width=151 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>objective<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border:solid windowtext 1.0pt;
+  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Score<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>given<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border:solid windowtext 1.0pt;
+  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Justification<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1;height:30.8pt'>
+  <td width=151 rowspan=5 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
+  padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>3<o:p></o:p></span></p>
+  </td>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Quick
+  responding<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>9<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Spring
+  mechanism<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>User
+  friendly<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>7<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Easy
+  to use<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Cost
+  effectiveness<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>-6<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4;height:30.8pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Safety<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Same
+  as datum<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5;height:30.8pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Less
+  maintenance<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Same
+  as datum<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:6;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
+  padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Design
+  idea no<o:p></o:p></span></p>
+  </td>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>objective<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Score<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>given<o:p></o:p></span></p>
+  </td>
+  <td width=244 valign=top style='width:183.3pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Justification<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:7;height:30.8pt'>
+  <td width=151 rowspan=5 valign=top style='width:113.1pt;border:solid windowtext 1.0pt;
+  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;
+  padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><span
+  style='mso-spacerun:yes'> </span>4<o:p></o:p></span></p>
+  </td>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Quick
+  responding<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  </td>
+  <td width=244 rowspan=5 valign=top style='width:183.3pt;border-top:none;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Datum
+  <o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:8;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>User
+  friendly<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:9;height:32.95pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Cost
+  effectiveness<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:32.95pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:10;height:30.8pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Safety<o:p></o:p></span></p>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:11;mso-yfti-lastrow:yes;height:30.8pt'>
+  <td width=151 valign=top style='width:113.1pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>Less
+  maintenance<o:p></o:p></span></p>
+  </td>
+  <td width=57 valign=top style='width:42.9pt;border-top:none;border-left:none;
+  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:30.8pt'>
+  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
+  normal;tab-stops:188.35pt'><span style='font-size:12.0pt;font-family:"Times New Roman","serif"'>0<o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='tab-stops:188.35pt'><span style='font-size:12.0pt;
+line-height:107%;font-family:"Times New Roman","serif"'><o:p>&nbsp;</o:p></span></p>
 
 </div>
 
