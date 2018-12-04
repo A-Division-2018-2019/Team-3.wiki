@@ -53,7 +53,7 @@
 ###   
 
 circuit diagram
-  
+  https://user-images.githubusercontent.com/42412468/49455831-d6fd7c00-f80d-11e8-8fe4-aff7004fec87.jpg
 
 ## Sprint 3 
 ## Installation of mechanism and testing of product
