@@ -53,6 +53,7 @@
 ###   
 
 # circuit diagram
+![](https://user-images.githubusercontent.com/42412468/49496128-2635c200-f88b-11e8-8f4a-c1c492a9fb32.jpg)
  ![]( https://user-images.githubusercontent.com/42412468/49455831-d6fd7c00-f80d-11e8-8fe4-aff7004fec87.jpg)
 ## Sprint 3 
 ## Installation of mechanism and testing of product
